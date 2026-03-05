@@ -1,0 +1,65 @@
+.settings-container {
+  max-width: 800px;
+}
+
+.settings-section {
+  background: var(--color-surface);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 24px;
+}
+
+.settings-section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  color: var(--color-text-primary);
+}
+
+.settings-section-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.language-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--color-bg);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.language-option:hover {
+  border-color: var(--color-border-hover);
+  background: var(--color-surface);
+}
+
+.language-option.active {
+  border-color: var(--color-text-primary);
+  background: var(--color-surface);
+}
+
+.language-flag {
+  font-size: 24px;
+}
+
+.language-name {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
